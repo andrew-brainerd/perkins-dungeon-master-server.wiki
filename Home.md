@@ -12,3 +12,4 @@ Perkins is a multiplayer adventuring system with the eventual goal of allowing f
 
 - [[High-Level Gameplay Overview|HighLevelOverview]]
 - [[Content Sources|ContentSources]]
+- [[Concessions And Modifications|ConcessionsAndModifications]]
