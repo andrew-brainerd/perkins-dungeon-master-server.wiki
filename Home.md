@@ -6,6 +6,8 @@ _An automated DM for online tabletop sessions._
 
 Perkins is a multiplayer adventuring system with the eventual goal of allowing for pure conversational role playing without the need for human DM. In the near term, it operates simlarly to a traditional MUD game with a text-based web interface.
 
+> :warning: The content of this wiki has not been ratified by members of the Perkins team. It is very much still in flux and will likely incur drastic changes in the near future.
+
 ## Page Hierarchy
 
 - [[Content Sources|ContentSources]]
