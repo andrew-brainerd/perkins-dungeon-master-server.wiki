@@ -21,7 +21,7 @@ Syntax for all discrete commands can take multiple forms for the sake of immersi
 
 ## Gameplay
 
-The actual game is [[based on SRD 5.1|ContentSources]] as if the players are together in a tabletop session, with a number of [[changes and concessions|ConcessionsAndModifications]] taken to account for the shift to a computer-driven experience. The game world exists as a directed graph, where each node is an `area`. The entire party shall always be in the same `area`<sup>3</sup>, though individuals may have different specific positions within each `area`. The high-level types of `area` are:
+The actual game is [[based on SRD 5.1|Content-Sources]] as if the players are together in a tabletop session, with a number of [[changes and concessions|ConcessionsAndModifications]] taken to account for the shift to a computer-driven experience. The game world exists as a directed graph, where each node is an `area`. The entire party shall always be in the same `area`<sup>3</sup>, though individuals may have different specific positions within each `area`. The high-level types of `area` are:
 
 1. `settlement`<sup>4</sup>- Town, city, encampment, building, etc. This is an area wherein players may rest, trade, interact with NPCs, and make use of any other facilities defined within that `area`. This is the primary non-combat zone where storytelling roleplay takes place.
 2. `dungeon`- Large grid-based area where players have fixed turns and combat takes place
