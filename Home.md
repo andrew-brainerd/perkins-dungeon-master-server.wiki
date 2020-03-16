@@ -1,5 +1,3 @@
-# Perkins Dungeon Master
-
 _An automated DM for online tabletop sessions._
 
 ## About
