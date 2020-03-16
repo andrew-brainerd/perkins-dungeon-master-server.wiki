@@ -1,7 +1,5 @@
 <!-- markdownlint-disable MD024 -->
 
-# Concessions and Modifications
-
 Implementing a tabletop roleplaying game in code, even with AI, is inherantly limited by the practical limits of programming. This document describes tweaks, workarounds, and deviations from the SRD necessary to implement the game.
 
 ## Party Movement and Story Progression
