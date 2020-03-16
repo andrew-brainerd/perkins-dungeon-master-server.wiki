@@ -1,7 +1,5 @@
 <!-- markdownlint-disable MD033 -->
 
-# High-Level Gameplay Overview
-
 This is a 10,000' view of the player experience. Fine details on how systems work will be included in focused pages.
 
 ## The Game Client
