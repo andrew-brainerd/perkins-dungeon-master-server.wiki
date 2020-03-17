@@ -1,4 +1,6 @@
 <!-- markdownlint-disable MD033 -->
+<!-- Title comes from the page name when rendered -->
+<!-- markdownlint-disable MD041 -->
 
 This is a 10,000' view of the player experience. Fine details on how systems work will be included in focused pages.
 

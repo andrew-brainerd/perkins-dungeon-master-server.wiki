@@ -1,4 +1,6 @@
 <!-- markdownlint-disable MD024 -->
+<!-- Title comes from the page name when rendered -->
+<!-- markdownlint-disable MD041 -->
 
 Implementing a tabletop roleplaying game in code, even with AI, is inherently limited by the practical limits of programming. This document describes tweaks, workarounds, and deviations from the SRD necessary to implement the game.
 
