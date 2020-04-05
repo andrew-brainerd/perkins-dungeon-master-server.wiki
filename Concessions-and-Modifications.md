@@ -33,3 +33,56 @@ The DM is responsible for taking actions to maintain the roleplaying atmosphere 
 ### Possible Solution
 
 A system may be put in place for players to nominate another player for `Inspiration`, approved by party vote or the party leader. A similar system could be put in place to warn players about metagaming or other actions of poor roleplaying.
+
+## Rolling for Abilities
+
+### Problem
+
+When working with a physical character sheet, the steps to roll abilities are:
+
+1. Roll 4d6
+2. Throw out the lowest roll
+3. Note the total
+4. Repeat 1-3 for 6 total ability scores
+5. Assign scores to abilities as the player sees fit
+
+Step 5 is somewhat problematic from a UI perspective, so we must tweak the rules slightly to improve player experience.
+
+### Solution
+
+Instead of asking the player to assign the exact totals to individual skills, the totals are initially assign in order. Then, the player may increment or decrement allocation to fit their character. Specific skill values will be restricted to the range of the minimum and maximum value from the roll, the total number of skill points allocated is limited to the initial total, and all skill points must be assigned before proceeding.
+
+For example, an initial roll may look something like:
+
+```none
+Strength:     10
+Dexterity:    16
+Constitution: 13
+Intelligence: 10
+Wisdom:       10
+Charisma:     15
+```
+
+If the player wishes to up their `Wisdom`, they will have to take points away from a skill that is above their minimum roll of `10`, and the cannot increment `Wisdom` higher than their maximum roll of `16`. A valid reallocation would be:
+
+```none
+Strength:     10
+Dexterity:    13
+Constitution: 10
+Intelligence: 10
+Wisdom:       16
+Charisma:     15
+```
+
+An invalid reallocation would be:
+
+```none
+Strength:     7
+Dexterity:    16
+Constitution: 13
+Intelligence: 10
+Wisdom:       13
+Charisma:     15
+```
+
+This is invalid because, even thought the roll total is preserved, `strength` is below the minimum roll.
